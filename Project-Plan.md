@@ -1,7 +1,11 @@
-1)     
-Create a list to hold the list of numbers [1, 1, 2, 2, 3, 3, 4, 4, 5, 5, 6, 6, 7, 7, 8, 8, 9, 9, 10, 10, 25, 50, 75, 100]  
-2)     
-Create a list to hold the operators  (+ - / *)                 
+1) 
+````    
+Create a list to hold the list of numbers [1, 1, 2, 2, 3, 3, 4, 4, 5, 5, 6, 6, 7, 7, 8, 8, 9, 9, 10, 10, 25, 50, 75, 100] 
+```` 
+2) 
+````    
+Create a list to hold the operators  (+ - / *) 
+````                
 3)      
 Define a function to extract six random numbers from the list of numbers.           
 4)       
